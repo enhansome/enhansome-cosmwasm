@@ -587,7 +587,7 @@
             "language": "Rust",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-10T23:33:19Z",
-            "open_issues": 78,
+            "open_issues": 79,
             "owner": "DA0-DA0",
             "repo": "dao-contracts",
             "stars": 217,
@@ -967,7 +967,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:20:26.859Z",
+    "last_updated": "2026-11-29T21:27:25.708Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: Curated list of tools, contracts, and projects working with CosmWasm",

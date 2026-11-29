@@ -166,7 +166,7 @@ protocol. Or just as inspiration
 
 These projects/contracts are developed and maintained by CosmWasm community.
 
-* [DA0-DA0/dao-contracts](https://github.com/DA0-DA0/dao-contracts) ⭐ 217 | 🐛 78 | 🌐 Rust | 📅 2026-11-10 - DAO DAO is
+* [DA0-DA0/dao-contracts](https://github.com/DA0-DA0/dao-contracts) ⭐ 217 | 🐛 79 | 🌐 Rust | 📅 2026-11-10 - DAO DAO is
   the leading software to build your own DAO on CosmWasm chains, quickly
   surpassing Aragon in functionality
 * [astroport-fi/astroport-core](https://github.com/astroport-fi/astroport-core) ⭐ 167 | 🐛 0 | 🌐 Rust | 📅 2026-10-15 - Astroport is
@@ -224,4 +224,4 @@ Looking for dApps to feature. See
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
