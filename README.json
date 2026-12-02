@@ -19,7 +19,7 @@
             "open_issues": 49,
             "owner": "CosmWasm",
             "repo": "cosmwasm",
-            "stars": 1146,
+            "stars": 1145,
             "topics": [
               "cosmos-sdk",
               "rust",
@@ -72,7 +72,7 @@
             "open_issues": 49,
             "owner": "CosmWasm",
             "repo": "cosmwasm",
-            "stars": 1146,
+            "stars": 1145,
             "topics": [
               "cosmos-sdk",
               "rust",
@@ -98,7 +98,7 @@
             "open_issues": 49,
             "owner": "CosmWasm",
             "repo": "cosmwasm",
-            "stars": 1146,
+            "stars": 1145,
             "topics": [
               "cosmos-sdk",
               "rust",
@@ -586,8 +586,8 @@
             "id": 402992355,
             "language": "Rust",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-10T23:33:19Z",
-            "open_issues": 79,
+            "last_commit": "2026-12-02T06:14:14Z",
+            "open_issues": 83,
             "owner": "DA0-DA0",
             "repo": "dao-contracts",
             "stars": 217,
@@ -967,7 +967,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:12:58.708Z",
+    "last_updated": "2026-12-02T11:59:01.899Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: Curated list of tools, contracts, and projects working with CosmWasm",
